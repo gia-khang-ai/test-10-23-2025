@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng nhập / Đăng ký</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="auth">
+    <div class="auth__container">
+      <section class="panel panel--form" aria-labelledby="welcome-title">
+      <div class="panel__inner">
+        <h1 id="welcome-title" class="title">Chào mừng trở lại</h1>
+        <p class="subtitle">Vui lòng nhập thông tin tài khoản</p>
+
+        <div class="tabs" role="tablist" aria-label="Chọn biểu mẫu">
+          <button class="tab is-active" role="tab" aria-selected="true" aria-controls="login-panel" id="tab-login">Đăng nhập</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="register-panel" id="tab-register">Đăng ký</button>
+        </div>
+
+        <form id="login-panel" class="form is-active" role="tabpanel" aria-labelledby="tab-login" novalidate>
+          <label class="field">
+            <span>Email</span>
+            <input id="login-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="email@domain.com" required>
+          </label>
+          <label class="field">
+            <span>Mật khẩu</span>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="••••••••" required minlength="6">
+          </label>
+          <div class="form__row">
+            <label class="checkbox">
+              <input type="checkbox" id="keep-logged-in">
+              <span>Ghi nhớ đăng nhập</span>
+            </label>
+            <a href="#" class="link">Quên mật khẩu?</a>
+          </div>
+          <button type="submit" class="btn btn--primary">Đăng nhập</button>
+          <div class="providers" aria-label="Đăng nhập nhanh">
+            <button class="provider" aria-label="Đăng nhập với Google">
+              <span class="provider__icon">G</span>
+              <span>Google</span>
+            </button>
+           
+            </button>
+            <button class="provider" aria-label="Đăng nhập với Facebook">
+              <span class="provider__icon">f</span>
+              <span>Facebook</span>
+            </button>
+          </div>
+        </form>
+
+        <form id="register-panel" class="form" role="tabpanel" aria-labelledby="tab-register" hidden novalidate>
+          <label class="field">
+            <span>Họ và tên</span>
+            <input id="register-name" name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A" required>
+          </label>
+          <label class="field">
+            <span>Email</span>
+            <input id="register-email" name="email" type="email" autocomplete="email" placeholder="email@domain.com" required>
+          </label>
+          <label class="field">
+            <span>Mật khẩu</span>
+            <input id="register-password" name="password" type="password" autocomplete="new-password" placeholder="Tối thiểu 6 ký tự" required minlength="6">
+          </label>
+          <label class="field">
+            <span>Nhập lại mật khẩu</span>
+            <input id="register-password-confirm" name="passwordConfirm" type="password" autocomplete="new-password" placeholder="Nhập lại mật khẩu" required minlength="6">
+          </label>
+          <button type="submit" class="btn btn--primary">Tạo tài khoản</button>
+          <p class="fine-print">Đã có tài khoản? <button type="button" class="link link--button" data-switch-to="login">Đăng nhập</button></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="panel panel--aside" aria-labelledby="quote-title">
+      <div class="panel__inner">
+        <h2 id="quote-title" class="title"> Theo Henry Ford,</h2>
+        <blockquote class="quote" cite="https://example.com">
+          <p>“Sự gắn kết và trách nhiệm: Chuyến xe là hành trình của sự kết nối giữa con người với con người, giữa con người với thế giới.”
+            
+            Sự khôn ngoan và cẩn trọng: Gương chiếu hậu không giúp ta thấy tương lai, nhưng có thể giúp ta tránh tai nạn.
+            
+Nhận thức về hành trình: "Đường đời cũng như đường phố – đôi lúc phải biết nhường nhịn để không gặp va chạm," đây là một ví dụ về triết lý ứng xử trên đường
+          </p>
+          <footer>
+          
+          </footer>
+        </blockquote>
+        <div class="nav">
+         
+        </div>
+      </div>
+    </section>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  </body>
+  </html>
+
+
